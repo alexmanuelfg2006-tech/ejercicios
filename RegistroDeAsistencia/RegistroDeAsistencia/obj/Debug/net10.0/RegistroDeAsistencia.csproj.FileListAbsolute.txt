@@ -1,0 +1,14 @@
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\bin\Debug\net10.0\RegistroDeAsistencia.exe
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\bin\Debug\net10.0\RegistroDeAsistencia.deps.json
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\bin\Debug\net10.0\RegistroDeAsistencia.runtimeconfig.json
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\bin\Debug\net10.0\RegistroDeAsistencia.dll
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\bin\Debug\net10.0\RegistroDeAsistencia.pdb
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.AssemblyInfoInputs.cache
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.AssemblyInfo.cs
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.csproj.CoreCompileInputs.cache
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.dll
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\refint\RegistroDeAsistencia.dll
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.pdb
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\RegistroDeAsistencia.genruntimeconfig.cache
+C:\Users\usuario\source\repos\RegistroDeAsistencia\RegistroDeAsistencia\obj\Debug\net10.0\ref\RegistroDeAsistencia.dll
