@@ -3,7 +3,7 @@
 Console.WriteLine("Tienda!");
 
 Producto  Producto1 = new("Arroz",2.50m,10);
-Producto  Producto2 = new("Frijoles",3.30m, 20);   
+Producto  Producto2 = new("Frijoles",3.00m, 8);   
 Producto  Producto3 = new("Aceite",5.75m, 6);
 
 Console.WriteLine("Información de los productos en stock:");
